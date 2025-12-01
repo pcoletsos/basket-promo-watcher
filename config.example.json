@@ -1,0 +1,11 @@
+{
+  "url": "https://flowerking.gr/index.php?route=checkout/cart",
+  "stay": 20,
+  "headful": true,
+  "json_only": true,
+  "keywords": ["loyalty", "reward"],
+  "credentials": {
+    "username": "your-email@example.com",
+    "password": "your-password"
+  }
+}
